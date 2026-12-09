@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dynamic Key-Value Object Builder with Live Table</title>
+  </head>
+  <body>
+    <input type="text" id="kinput" />
+    <input type="text" id="vinput" />
+    <button id="addkbBtn">Add</button>
+
+    <table border="1" id="kvTable">
+      <thead>
+        <tr>
+          <th>Key</th>
+          <th>Value</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+    <script>
+      const data = {};
+      const tbody = document.querySelector("#kvTable tbody");
+      document.getElementById("addkbBtn").addEventListener("click", () => {
+        const k = document.getElementById("kinput").value.trim();
+        const v = document.getElementById("vinput").value.trim();
+        if (!k || !v) return;
+        data[k] = v;
+        tbody.innerHTML = Object.entries(data)
+          .map(([key, val]) => `<tr><td>${key}</td><td>${val}</td></tr>`)
+          .join("");
+      });
+    </script>
+  </body>
+</html>
