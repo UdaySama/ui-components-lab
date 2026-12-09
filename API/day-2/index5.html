@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Check Palindrome String</title>
+  </head>
+  <body>
+    <input type="text" id="pal" />
+    <button id="btn">Check</button>
+    <p id="result"></p>
+
+    <script>
+      document.getElementById("btn").addEventListener("click", () => {
+        const raw = document
+          .getElementById("pal")
+          .value.toLowerCase()
+          .replace(/[^a-z0-9]/g, "");
+        const isPal =
+          raw.length > 0 && raw === raw.split("").reverse().join("");
+        document.getElementById("result").textContent = isPal
+          ? "Palindrome"
+          : "Not Palindrome";
+      });
+    </script>
+  </body>
+</html>
