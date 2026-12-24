@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create a Styled Link (a)</title>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script>
+      const link = document.createElement("a");
+      link.href = "https://gemini.google.com/app/0796f51794615d44";
+      link.target = "_blank";
+      link.textContent = "gemini.google.com";
+      link.style.color = "#0284c7";
+      link.style.textDecoration = "none";
+      link.style.fontWeight = "600";
+      document.getElementById("app").appendChild(link);
+    </script>
+  </body>
+</html>
