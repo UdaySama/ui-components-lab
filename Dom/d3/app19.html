@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply a CSS Class with</title>
+    <style>
+        .badge{
+            display: inline-block;
+            padding: 4px 10px;
+            background: #dcfce7;
+            color: #166534;
+            border-radius: 999px;
+            font-weight: bold;
+
+        }
+    </style>
+</head>
+<body>
+    <div id="app"></div>
+    <script>
+        const badge = document.createElement('span')
+        badge.textContent = "Active";
+        badge.classList.add('badge')
+        document.getElementById('app').appendChild(badge)
+    </script>
+    
+</body>
+</html>
