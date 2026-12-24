@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create a Card Container</title>
+  </head>
+  <body>
+    <div id="app"></div>
+
+    <script>
+      const card = document.createElement("div");
+      card.textContent = "Profile Card";
+      card.style.cssText =
+        "width:220px;padding:16px;border:1px solid #cbd5e1;border-radius:10px;background:#f8fafc;font-family:sans-serif;";
+        document.getElementById('app').appendChild(card)
+    </script>
+  </body>
+</html>
